@@ -27,4 +27,4 @@ The application allows users to browse products, search, filter and sort them, v
 - [Jira Task Board](https://shunko1999.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none)
 - [My Interview — Candidate Recording](https://drive.google.com/file/d/1Hoej_QQmOkRq9-NfRwP3dd2Lid2q7JBb/view?usp=drive_link)
 
-_Note:_ Jira board is private and shown in video on [https://drive.google.com/open?id=1Hoej_QQmOkRq9-NfRwP3dd2Lid2q7JBb&disco=doco.9Eze-9UBGVoGXcLAtaC_8w](03:08)
+_Note:_ Jira board is private and shown in video on [03:08](https://drive.google.com/open?id=1Hoej_QQmOkRq9-NfRwP3dd2Lid2q7JBb&disco=doco.9Eze-9UBGVoGXcLAtaC_8w)
